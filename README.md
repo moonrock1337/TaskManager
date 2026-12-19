@@ -29,6 +29,7 @@ dotnet run --project TaskManager.csproj
 
 ## Блок и задачи
 
-Блок 1 — базовый список задач. Issues: [#1](https://github.com/moonrock1337/TaskManager/issues/1) и [#2](https://github.com/moonrock1337/TaskManager/issues/2). PR: [#3](https://github.com/moonrock1337/TaskManager/pull/3) и будет указан после создания второго PR.
+Блок 1 — базовый список задач. Issues: [#1](https://github.com/moonrock1337/TaskManager/issues/1) и [#2](https://github.com/moonrock1337/TaskManager/issues/2). PR: [#3](https://github.com/moonrock1337/TaskManager/pull/3) и [#4](https://github.com/moonrock1337/TaskManager/pull/4).
 
 Проверка: самопроверка одиночного проекта и сборка `dotnet build`.
+
